@@ -7,7 +7,6 @@ TARGET = $(BUILD_DIR)/proj2
 SRC = proj2.c
 OBJ = $(BUILD_DIR)/proj2.o
 
-.PHONY: all clean test
 
 # build main file
 all: $(TARGET)
